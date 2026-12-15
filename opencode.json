@@ -1,13 +1,12 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "plan",
-  "agent": {
+  "agents": {
     "plan": {
-      "model": "google/gemini-3.5-flash-lite"
+      "model": "google/gemini-3.6-flash"
     },
     "build": {
-      "model": "google/gemini-3.5-flash-lite",
-      "variant": "low"
+      "model": "google/gemini-3.5-flash-lite#low"
     }
   }
 }
